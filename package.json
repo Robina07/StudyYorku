@@ -1,0 +1,16 @@
+{
+  "name": "simple-backend",
+  "version": "1.0.0",
+  "description": "Simple timer + quiz backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1"
+  },
+  "devDependencies": {
+    "supertest": "^6.3.3"
+  },
+  "type": "commonjs"
+}

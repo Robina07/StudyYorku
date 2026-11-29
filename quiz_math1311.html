@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Knowledge Quiz-MATH 1311</title>
+  <link rel="stylesheet" href="finalStyle.css" />
+  <link rel="icon" href="https://yorkinternational.yorku.ca/files/2019/09/lion_logo-300x246.png" type="image/x-icon" />
+  <script src="script.js" defer="true"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+<body>
+    <!-- menu setup-->
+  <nav class="sidebar" id="sidebar">
+    <ul class="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sheet_general.html">Study Sheets</a></li>
+
+      <li class="submenu">
+        <button class="submenu-btn">MATH 1300 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_math1300.html">Formula Sheet</a></li>
+          <li><a href="quiz_math1300.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li class="submenu">
+        <button class="submenu-btn">MATH 1311 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_math1311.html">Formula Sheet</a></li>
+          <li><a href="quiz_math1311.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li class="submenu">
+        <button class="submenu-btn">MATH 1019 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_math1019.html">Formula Sheet</a></li>
+          <li><a href="quiz_math1019.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li class="submenu">
+        <button class="submenu-btn">PHYS 1411 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_phys1411.html">Formula Sheet</a></li>
+          <li><a href="quiz_phys1411.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li><a href="timer.html">Study Timer</a></li>
+      <li><a href="resources.html">Resources</a></li>
+    </ul>
+
+    <button class="collapse-btn" id="collapseBtn">≪</button>
+  </nav>
+
+  <!-- content -->
+  <div class="content">
+    <h1>Quiz - MATH 1311</h1>
+    <div class="bar">
+      <div class="progress"></div>
+    </div>
+    <!-- Quiz Section-->
+    <div class="status">
+      <p>Total Questions - <span id="totalQuestions">0</span></p>
+      <p>Questions Done - <span id="questionsDone">0</span></p>
+      <p>Questions Remaining - <span id="quetionsRemaining">0</span></p>
+<!-- Quiz Question (10 Questions)-->
+    </div>
+
+    <div class="questions">
+      <section class="type">
+        <p>1. Height is an example of a numerical Variable</p>
+
+        <label class="choice">True
+          <input type="radio" data-correct="true" name="q1"> <!-- Correct answer -->
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">False
+          <input type="radio" name="q1">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="Height is measured with numbers, so it is a numerical (quantitative) variable." readonly>Answer: </textarea>
+
+      </section>
+    </div>
+
+    <div class="questions">
+      <section class="type">
+        <p>2. A patient goes to see the doctor. The doctor performs a test for HIV which is 99% reliable: That
+          is, 99% of HIV+ people test positive and 99% of HIV- people test negative. Only 1% of the population in
+          the country are HIV+. The patient tests positive. What is the probability that the patient actually has HIV? </p>
+
+        <label class="choice">0.8
+          <input type="radio" name="q2"> <!-- Correct answer -->
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">0.96
+          <input type="radio" name="q2">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">0.74
+          <input type="radio" name="q2">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">0.5
+          <input type="radio" data-correct="true" name="q2">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="Use Bayes' Rule — even with a positive test, the low base rate makes the true-positive probability about 0.50." readonly>Answer: </textarea>
+
+      </section>
+    </div>
+
+    <div class="questions">
+      <section class="type">
+        <p>3. What is the minimum and maximum Value in the following data: 5,10,65,9,20,1,55,3,8</p>
+
+        <label class="choice">1 and 65
+          <input type="radio" data-correct="true" name="q3"> <!-- Correct answer -->
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">1 and 3
+          <input type="radio" name="q3">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">55 and 65
+          <input type="radio" name="q3">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">3 and 55
+          <input type="radio" name="q3">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="Simply pick the smallest (1) and largest (65) values in the list." readonly>Answer: </textarea>
+
+      </section>
+    </div>
+
+    <div class="questions">
+      <section class="type">
+        <p>4. Shoppers at a mall are surveyed to determine the attitudes of Ontarians about raising the sales tax –
+          is this survey sample representative with regard to the question of interest?</p>
+
+        <label class="choice">Yes
+          <input type="radio" name="q4"> <!-- Correct answer -->
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">No
+          <input type="radio" data-correct="true" name="q4">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">Cannot be determined
+          <input type="radio" name="q4">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">Maybe
+          <input type="radio" name="q4">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="Mall shoppers are not a random sample of all Ontarians, so the survey is not representative." readonly>Answer: </textarea>
+
+      </section>
+    </div>
+
+    <div class="questions">
+      <section class="type">
+        <p>5. A production line produces AA batteries with a reliability rate of 95%. A sample of n = 200
+          batteries is selected. Find the probability that at least 195 of the batteries work. </p>
+
+        <label class="choice">0.78936
+          <input type="radio" name="q5"> <!-- Correct answer -->
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">0.07215
+          <input type="radio" data-correct="true" name="q5">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">0.02367
+          <input type="radio" name="q5">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">0.05759
+          <input type="radio" name="q5">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="Use the binomial distribution 𝑃(𝑋≥195) with 𝑛=200 and 𝑝=0.95; it evaluates to about 0.072." readonly>Answer: </textarea>
+
+      </section>
+    </div>
+
+    <div class="questions">
+      <section class="type">
+        <p>6.  Suppose that the population of grade point averages (GPAs) for students at the end of their first
+          year at a large university has a mean of 3.1 and a standard deviation of 0.5. Find the probability that the
+          sample mean of 100 randomly selected students will be 3.15 or greater. </p>
+
+        <label class="choice">0.84134
+          <input type="radio" name="q6"> <!-- Correct answer -->
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">3.5
+          <input type="radio" name="q6">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">0.15866
+          <input type="radio" data-correct="true" name="q6">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">0.5
+          <input type="radio" name="q6">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="Convert 3.15 to a z-score; the z-score gives a probability of 0.1587." readonly>Answer: </textarea>
+
+      </section>
+    </div>
+
+    <div class="questions">
+      <section class="type">
+        <p>7. In a random sample of n = 300 drivers,
+          48 individuals say that they never wear a seatbelt when driving. Calculate the standard error, s.e., of p̂. </p>
+
+        <label class="choice">0.212
+          <input type="radio" data-correct="true" name="q7"> <!-- Correct answer -->
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">0.16
+          <input type="radio" name="q7">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">0.0150
+          <input type="radio" name="q7">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">none of the above
+          <input type="radio" name="q7">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="Compute the Standard error SE(p̂) = sqrt(p̂(1−p̂)/n) = sqrt(0.16*0.84/300) =0.0212." readonly>Answer: </textarea>
+
+      </section>
+    </div>
+
+    <div class="questions">
+      <section class="type">
+        <p>8. A random sample of n = 500 observations from a binomial population produced x = 173 successes.
+          Find a 90% confidence interval for p. </p>
+
+        <label class="choice">0.3879 to 0.5479
+          <input type="radio" name="q8"> <!-- Correct answer -->
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">0.311 to 0.381
+          <input type="radio" data-correct="true" name="q8">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">0.381 to 0.311
+          <input type="radio" name="q8">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">Four
+          <input type="radio" name="q8">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="Find p hat=173/500=0.346 and use p hat±1.645⋅𝑆𝐸 to get 0.311 to 0.381" readonly>Answer: </textarea>
+
+      </section>
+    </div>
+
+    <div class="questions">
+      <section class="type">
+        <p>9. A hypothesis test is done to determine if
+          the proportion of a certain ethnic group having blood type A is greater than 40%. In a sample of 1,000 individuals from that ethnic group, 440 have blood type A.
+          The results are reported as z = 2.58, p = 0.0049. Find the null value, p<sub>0</sub> and the sample proportion, p̂
+        </p>
+
+        <label class="choice">0.6 and 0.44
+          <input type="radio" name="q9"> <!-- Correct answer -->
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">0.4 and 0.88
+          <input type="radio" name="q9">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">0.5 and 0.55
+          <input type="radio" name="q9">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">0.4 and 0.44
+          <input type="radio" data-correct="true" name="q9">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback=" Null value is the claimed 0.40, and the sample proportion is 440/1000=0.44." readonly>Answer: </textarea>
+
+      </section>
+    </div>
+
+    <div class="questions">
+      <section class="type">
+        <p>10. The U.S Department of Transportation recently reported that the mean age of all highway
+          bridges in the US is 42 years. Is the value of a population parameter, or a sample statistic? </p>
+
+        <label class="choice">population Parameter
+          <input type="radio" data-correct="true" name="q10"> <!-- Correct answer -->
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">Sample statistic
+          <input type="radio" name="q10">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">Both
+          <input type="radio" name="q10">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">none
+          <input type="radio" name="q10">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="It describes all US bridges, so it is a population parameter." readonly>Answer: </textarea>
+
+      </section>
+    </div>
+
+  </div>
+
+</body>
+</html>

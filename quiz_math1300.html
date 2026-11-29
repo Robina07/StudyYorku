@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Knowledge Quiz-MATH 1300</title>
+  <link rel="stylesheet" href="finalStyle.css">
+  <link rel="icon" href="https://yorkinternational.yorku.ca/files/2019/09/lion_logo-300x246.png" type="image/x-icon" />
+
+  <script src="script.js" defer="true"></script>
+ <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+<body>
+  <nav class="sidebar" id="sidebar">
+    <ul class="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sheet_general.html">Study Sheets</a></li>
+
+      <li class="submenu">
+        <button class="submenu-btn">MATH 1300 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_math1300.html">Formula Sheet</a></li>
+          <li><a href="quiz_math1300.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li class="submenu">
+        <button class="submenu-btn">MATH 1311 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_math1311.html">Formula Sheet</a></li>
+          <li><a href="quiz_math1311.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li class="submenu">
+        <button class="submenu-btn">MATH 1019 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_math1019.html">Formula Sheet</a></li>
+          <li><a href="quiz_math1019.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li class="submenu">
+        <button class="submenu-btn">PHYS 1411 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_phys1411.html">Formula Sheet</a></li>
+          <li><a href="quiz_phys1411.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li><a href="timer.html">Study Timer</a></li>
+      <li><a href="resources.html">Resources</a></li>
+    </ul>
+
+    <button class="collapse-btn" id="collapseBtn">≪</button>
+  </nav>
+
+  <!-- content -->
+  <div class="content">
+ <h1>Quiz - MATH 1300</h1>
+<div class="bar"> 
+<div class="progress"></div>
+</div>
+
+<div class="status">
+  <p>Total Questions - <span id="totalQuestions">0</span></p>
+  <p>Questions Done - <span id="questionsDone">0</span></p>
+  <p>Questions Remaining - <span id="quetionsRemaining">0</span></p>
+  <!-- Updated in javascript -->
+</div>
+
+<div class="questions"> 
+  <section class ="type">
+        <p>1. Evaluate the limit, if it exists.
+          <br>
+          (lim x→2) (x<sup>3</sup> - 8) / (x<sup>2</sup> - 4)
+        </p>
+
+        <label class="choice">3
+          <input type="radio" data-correct="true" name="q1"> <!-- Correct answer -->
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">4
+          <input type="radio" name="q1">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">6
+          <input type="radio" name="q1">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">5
+          <input type="radio" name="q1">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="The numerator can be factored as a difference of cubes." readonly>Answer: </textarea> <!-- Feedback here -->
+
+      </section>
+     </div>
+  
+<div class="questions"> 
+  <section class ="type">
+        <p>2. If for every 𝜀 > 0 we can find a 𝛿 > 0 such that if 0 < |x − a| < 𝛿 then |f(x) − L| < 𝜀, then we can say (lim x→a) f(x) = L.
+        </p>
+
+        <label class="choice">True
+          <input type="radio" data-correct="true" name="q2">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">False
+          <input type="radio" name="q2">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">Sometimes
+          <input type="radio" name="q2">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">Not enough information
+          <input type="radio" name="q2">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="True." readonly>Answer: </textarea>
+        
+      </section>
+     </div>
+
+<div class="questions"> 
+  <section class ="type">
+        <p>3. For the function f whose graph is given, state the value of the limit, if it exists
+          <br>
+          <img id="transformImage" src="Graph_1.png" alt="Graph of f">
+        </p>
+
+        <label class="choice">DNE
+          <input type="radio" data-correct="true" name="q3">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">4
+          <input type="radio" name="q3">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">1
+          <input type="radio" name="q3">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">3
+          <input type="radio" name="q3">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="Consider the right and left handed limits." readonly>Answer: </textarea>
+        
+      </section>
+     </div>
+  
+<div class="questions"> 
+  <section class ="type">
+        <p>4. Find the limit
+          <br>
+          (lim x→0+) 9tan<sup>-1</sup>(ln(x))
+        </p>
+
+        <label class="choice">-9/2
+          <input type="radio" name="q4">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">-2/9π
+          <input type="radio" name="q4">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">-9π/2
+          <input type="radio" data-correct="true" name="q4">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">92/π
+          <input type="radio" name="q4">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="Work your way up from ln(x) and what happens when it approaches 0 from the right." readonly>Answer: </textarea>
+        
+      </section>
+     </div>
+  
+<div class="questions"> 
+  <section class ="type">
+        <p>5. Differentiate the function
+          <br>
+          f(x) = (2x<sup>2</sup> - 6x + 4) / (√x)
+        </p>
+
+        <label class="choice">DNE
+          <input type="radio" name="q5">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">f'(x) = (3x<sup>2</sup> - 6x - 7) / (x<sup>3/4</sup>)
+          <input type="radio" name="q5">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">f'(x) = (5x<sup>2</sup> - 3x - 2) / (x<sup>3/2</sup>)
+          <input type="radio" name="q5">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">f'(x) = (3x<sup>2</sup> - 3x - 2) / (x<sup>3/2</sup>)
+          <input type="radio" data-correct="true" name="q5">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="You can use the product or quotient rule to solve." readonly>Answer: </textarea>
+        
+      </section>
+     </div>
+
+<div class="questions"> 
+  <section class ="type">
+        <p>6. For what values of x is the function f(x) = |x<sup>2</sup> - 4| differentiable?</p>
+
+        <label class="choice">x = (-∞, -3) U (-2, 2) U (3, ∞)
+          <input type="radio" name="q6">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">x = (-∞, -2) U (-2, 2) U (2, ∞)
+          <input type="radio" data-correct="true" name="q6">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">x = (-∞, -2) U (-2, 2)
+          <input type="radio" name="q6">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">x = (-∞, -2) U (2, ∞)
+          <input type="radio" name="q6">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="Consider points where differentiability can fail, and what may happen around those points." readonly>Answer: </textarea>
+
+      </section>
+     </div>
+  
+<div class="questions"> 
+  <section class ="type">
+        <p>7. Find an equation of the tangent line to the curve at the given point.
+          <br>
+          y = e<sup>x</sup>cos(x) + sin(x) at (0, 1)
+        </p>
+
+        <label class="choice">y = 2x + 1
+          <input type="radio" data-correct="true" name="q7"> 
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">y = 2x - 1
+          <input type="radio" name="q7">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">y = -2x + 1
+          <input type="radio" name="q7">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">y = -2x - 3
+          <input type="radio" name="q7">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="You can use different derivative rules to solve for the derivative. Consider what the derivative is, and how it can be used with the point and equation y=mx+b." readonly>Answer: </textarea>
+        
+      </section>
+     </div>
+
+<div class="questions"> 
+  <section class ="type">
+        <p>8. Find an equation of the tangent line to the curve at the given point.
+          <br>
+          y = sin(sin(x)) at (2π, 0)</p>
+
+        <label class="choice">y = x - 2π - 1
+          <input type="radio" name="q8">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">y = x - 2π + 1
+          <input type="radio" name="q8">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">y = x - 2π
+          <input type="radio" data-correct="true" name="q8">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">y = x - 2π + 2
+          <input type="radio" name="q8">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="You can use chain rule to solve for the derivative. Consider what the derivative is, and how it can be used with the point and equation y=mx+b." readonly>Answer: </textarea>
+        
+      </section>
+     </div>
+  
+<div class="questions"> 
+  <section class ="type">
+        <p>9. Find dy/dx by implicit differentiation
+          <br>
+          sin(x<sup>2</sup> + y<sup>2</sup>) = y
+        </p>
+
+        <label class="choice">y' = -(2xcos(x<sup>2</sup> + y<sup>2</sup>)) / (2ycos(x<sup>2</sup> + y<sup>2</sup>) - 1)
+          <input type="radio" data-correct="true" name="q9"> 
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">y' = -x / y
+          <input type="radio" name="q9">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">y' = (2xcos(x<sup>2</sup> + y<sup>3</sup>)) / (2ycos(x<sup>2</sup> + y<sup>2</sup>) + 1)
+          <input type="radio" name="q9">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">y' = (2xsin(x<sup>2</sup> + y<sup>2</sup>)) / (xcos(x<sup>2</sup> + y<sup>2</sup> + xy) - 1)
+          <input type="radio" name="q9">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="Treat y as a function of x and apply the chain rule to solve for dy/dx." readonly>Answer: </textarea>
+        
+      </section>
+     </div>
+  
+<div class="questions"> 
+  <section class ="type">
+        <p>10. Find the derivative of the function
+          <br>
+          y = (tan<sup>-1</sup>(6x))<sup>2</sup>
+        </p>
+
+        <label class="choice">y' = 11(arctan(5x)) / (1 + 37x<sup>2</sup>)
+          <input type="radio" name="q10"> 
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">y' = 10(arctan(6x)) / (1 + 36x<sup>2</sup>)
+          <input type="radio" name="q10">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">y' = 11(arctan(6x)) / (1 + 37x<sup>2</sup>)
+          <input type="radio" name="q10">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">y' = 12(arctan(6x)) / (1 + 36x<sup>2</sup>)
+          <input type="radio" data-correct="true" name="q10">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="Consider whcich trigonometic derivatives and derivative rules may be helpful to solve." readonly>Answer: </textarea>
+        
+      </section>
+     </div>
+    
+</div>
+
+
+</body>
+</html>

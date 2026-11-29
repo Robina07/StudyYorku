@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Knowledge Quiz-PHYS 1411</title>
+  <link rel="stylesheet" href="finalStyle.css">
+  <link rel="icon" href="https://yorkinternational.yorku.ca/files/2019/09/lion_logo-300x246.png" type="image/x-icon" />
+
+  <script src="script.js" defer="true"></script>
+ <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+<body>
+  <nav class="sidebar" id="sidebar">
+    <ul class="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sheet_general.html">Study Sheets</a></li>
+
+      <li class="submenu">
+        <button class="submenu-btn">MATH 1300 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_math1300.html">Formula Sheet</a></li>
+          <li><a href="quiz_math1300.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li class="submenu">
+        <button class="submenu-btn">MATH 1311 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_math1311.html">Formula Sheet</a></li>
+          <li><a href="quiz_math1311.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li class="submenu">
+        <button class="submenu-btn">MATH 1019 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_math1019.html">Formula Sheet</a></li>
+          <li><a href="quiz_math1019.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li class="submenu">
+        <button class="submenu-btn">PHYS 1411 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_phys1411.html">Formula Sheet</a></li>
+          <li><a href="quiz_phys1411.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li><a href="timer.html">Study Timer</a></li>
+      <li><a href="resources.html">Resources</a></li>
+    </ul>
+
+    <button class="collapse-btn" id="collapseBtn">≪</button>
+  </nav>
+
+  <!-- content -->
+  <div class="content">
+ <h1>Quiz - PHYS 1411</h1>
+<div class="bar"> 
+<div class="progress"></div>
+</div>
+
+<div class="status">
+  <p>Total Questions - <span id="totalQuestions">0</span></p>
+  <p>Questions Done - <span id="questionsDone">0</span></p>
+  <p>Questions Remaining - <span id="quetionsRemaining">0</span></p>
+  <!-- Updated in javascript -->
+</div>
+
+<div class="questions"> 
+  <section class ="type">
+        <p>1. The Large Hadron Collider at CERN is circular and has a radius of r=4.3km.
+          If you begin at the ATLAS detector and walk s=1.8km around the circular tunnel, 
+          through what angle have you moved?
+        </p>
+
+        <label class="choice">0.419rad
+          <input type="radio" data-correct="true" name="q1"> <!-- Correct answer -->
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">0.256rad
+          <input type="radio" name="q1">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">4.33rad
+          <input type="radio" name="q1">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">9.33rad
+          <input type="radio" name="q1">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="Use the arc length formula to solve." readonly>Answer: </textarea> <!-- Feedback here -->
+
+      </section>
+     </div>
+  
+<div class="questions"> 
+  <section class ="type">
+        <p>2. The muscles in a grasshopper’s legs can propel the insect 
+          upward at 3.0 m/s. How high can the grasshopper jump?
+        </p>
+
+        <label class="choice">3.99m
+          <input type="radio" name="q2">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">2.3m
+          <input type="radio" name="q2">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">0.46m
+          <input type="radio" data-correct="true" name="q2">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">0.6m
+          <input type="radio" name="q2">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="Consider an equation with velocity, acceleration (due to gravity) and displacement." readonly>Answer: </textarea>
+        
+      </section>
+     </div>
+
+<div class="questions"> 
+  <section class ="type">
+        <p>3. In a chase scene, a movie stuntman runs horizontally off the flat roof of one building and lands on another roof 1.9 m lower. If the gap between the buildings is 4.5 m wide, how fast must he run to cross the gap?</p>
+
+        <label class="choice">7.23m/s
+          <input type="radio" data-correct="true" name="q3">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">7.0m/s
+          <input type="radio" name="q3">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">73.2m/s
+          <input type="radio" name="q3">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">0.723m /s
+          <input type="radio" name="q3">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="This is a projectile motion question where the initial verticle velocity is 0m/s." readonly>Answer: </textarea>
+        
+      </section>
+     </div>
+  
+<div class="questions"> 
+  <section class ="type">
+        <p>4. A biologist is studying the growth of rats on the Space Station. To determine a rat’s mass, she puts it in a 320-g cage, attaches a spring scale, and pulls so that the scale reads 0.46 N. If rat and cage accelerate at 0.40 m/s<sup>2</sup>, what’s the rat’s mass?</p>
+
+        <label class="choice">849g
+          <input type="radio" name="q4">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">830g
+          <input type="radio" data-correct="true" name="q4">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">730g
+          <input type="radio" name="q4">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">822g
+          <input type="radio" name="q4">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="Solve for the total mass of the system, and then the rat, and don't forget to convert to SI units." readonly>Answer: </textarea>
+        
+      </section>
+     </div>
+  
+<div class="questions"> 
+  <section class ="type">
+        <p>5. Children sled down a 41-m-long hill inclined at 25<sup>o</sup>. At the bottom, the slope levels out. If the coefficient of friction is 0.12, how far do the children slide on the level ground?</p>
+
+        <label class="choice">37m
+          <input type="radio" name="q5">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">120m
+          <input type="radio" name="q5">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">0m
+          <input type="radio" name="q5">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">107m
+          <input type="radio" data-correct="true" name="q5">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="Consider some equations to get the speed at the bottom of the ramp, and then solve for displacement (on level ground)." readonly>Answer: </textarea>
+        
+      </section>
+     </div>
+
+<div class="questions"> 
+  <section class ="type">
+        <p>6. A police officer investigating an accident estimates that a moving car hit a stationary car at 25 km/h. Before the collision, the car left 47-m-long skid marks as it braked. The officer determines that the coefficient of kinetic friction was 0.71. What was the initial speed of the moving car?</p>
+
+        <label class="choice">50km/h
+          <input type="radio" name="q6">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">82km/h
+          <input type="radio" name="q6">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">95km/h
+          <input type="radio" data-correct="true" name="q6">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">42km/h
+          <input type="radio" name="q6">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="Consider what forces are acting on the car as it slows down, and solve for the initial speed." readonly>Answer: </textarea>
+
+      </section>
+     </div>
+  
+<div class="questions"> 
+  <section class ="type">
+        <p>7. A tractor tows a plane from its airport gate, doing 8.7 MJ of work. The link from the plane to the tractor makes a 22<sup>o</sup> angle with the plane’s motion, and the tension in the link is 0.41 MN. How far does the tractor move the plane?</p>
+
+        <label class="choice">22.9m
+          <input type="radio" data-correct="true" name="q7"> 
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">25m
+          <input type="radio" name="q7">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">28.9m
+          <input type="radio" name="q7">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">13.7m
+          <input type="radio" name="q7">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="Consider just the horizontal component of this problem, and solve for displacement." readonly>Answer: </textarea>
+        
+      </section>
+     </div>
+
+<div class="questions"> 
+  <section class ="type">
+        <p>8. As a highway engineer, you’re asked to design a runaway truck lane on a mountain road. The lane will head uphill at 30<sup>o</sup> and should be able to accommodate a 16,000-kg truck with failed brakes entering the lane at 110 km/h. How long should you make the lane? Neglect friction.</p>
+
+        <label class="choice">103m
+          <input type="radio" name="q8">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">95.2m
+          <input type="radio" data-correct="true" name="q8">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">72m
+          <input type="radio" name="q8">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">92.3m
+          <input type="radio" name="q8">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="Energy cannot be created or destroyed, only transferred, so consider what happens to kinetic energy as the truck goes up the ramp, and solve for how long the ramp should be." readonly>Answer: </textarea>
+        
+      </section>
+     </div>
+  
+<div class="questions"> 
+  <section class ="type">
+        <p>9. Your roommate is writing a science fiction novel and asks your advice about a plot point. Her characters are mining ore on the Moon and launching it toward Earth. Bins with 1500 kg of ore will be launched by a large spring, to be compressed 17 m. It takes a speed of 2.4 km/s to escape the Moon’s gravity. What do you tell her is an appropriate spring constant?</p>
+
+        <label class="choice">29.9MN
+          <input type="radio" data-correct="true" name="q9"> 
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">33MN
+          <input type="radio" name="q9">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">15.4MN
+          <input type="radio" name="q9">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">30.5MN
+          <input type="radio" name="q9">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="Energy can only be transferred, consider what happens to the energy from the spring as the bins are released." readonly>Answer: </textarea>
+        
+      </section>
+     </div>
+  
+<div class="questions"> 
+  <section class ="type">
+        <p>10. A typical bumblebee has mass 0.25 mg. It beats its wings 100 times per second, and the wings undergo an average displacement of about 1.5 mm. When the bee is hovering over a flower, the average force between wings and air must support the bee’s weight. Estimate the average power the bee expends in hovering.</p>
+
+        <label class="choice">0.422mW
+          <input type="radio" name="q10"> 
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">0.256mW
+          <input type="radio" name="q10">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">0.145mW
+          <input type="radio" name="q10">
+          <span class="multiple"></span>
+        </label>
+
+        <label class="choice">0.368mW
+          <input type="radio" data-correct="true" name="q10">
+          <span class="multiple"></span>
+        </label>
+
+        <textarea class="feedback" data-feedback="Estimate the average power by finding the work it takes the bee to hover." readonly>Answer: </textarea>
+        
+      </section>
+     </div>
+    
+</div>
+
+</body>
+</html>

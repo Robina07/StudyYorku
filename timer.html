@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Study Timer</title>
+  <link rel="stylesheet" href="finalStyle.css">
+  <link rel="icon" href="https://yorkinternational.yorku.ca/files/2019/09/lion_logo-300x246.png" type="image/x-icon" />
+  <script src="script.js" defer="true"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+
+<body>
+  <nav class="sidebar" id="sidebar">
+    <ul class="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sheet_general.html">Study Sheets</a></li>
+
+      <li class="submenu">
+        <button class="submenu-btn">MATH 1300 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_math1300.html">Formula Sheet</a></li>
+          <li><a href="quiz_math1300.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li class="submenu">
+        <button class="submenu-btn">MATH 1311 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_math1311.html">Formula Sheet</a></li>
+          <li><a href="quiz_math1311.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li class="submenu">
+        <button class="submenu-btn">MATH 1019 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_math1019.html">Formula Sheet</a></li>
+          <li><a href="quiz_math1019.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li class="submenu">
+        <button class="submenu-btn">PHYS 1411 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_phys1411.html">Formula Sheet</a></li>
+          <li><a href="quiz_phys1411.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li><a href="timer.html">Study Timer</a></li>
+      <li><a href="resources.html">Resources</a></li>
+    </ul>
+
+    <button class="collapse-btn" id="collapseBtn">≪</button>
+  </nav>
+
+  <!-- Centered Timer Page Content -->
+   <div class="content">
+   <h1>Study Timer</h1>
+   <hr>
+   <p></p>
+   <p>Mode 1: Stopwatch--This mode is super simple: it starts at zero and counts upward. You can start it, pause it, stop it, or completely reset it whenever you want. It’s perfect for tracking how long you’ve been studying without setting a specific limit.</p>
+   <p>Mode 2: Countdown Timer--This mode lets you choose exactly how long you want to study. Just type in the number of minutes, anywhere from 1 minute all the way up to 60 minutes (or whatever amount you prefer). Once the timer runs out, it alerts you so you know your session is done.</p>
+   <hr>
+  <div class="time">
+  <div id="time-display">00:00:00:00</div>
+
+  <div class="timer-buttons">
+    <button id="start-btn">Start</button>
+    <button id="pause-btn">Pause</button>
+    <button id="reset-btn">Reset</button>
+  </div>
+
+  <div id="set-time">
+    <input type="number" id="minutes-input" placeholder="Minutes">
+    <button id="set-btn">Set Timer</button>
+  </div>
+
+  <button id="toggle-mode" style="margin-top: 10px;">Switch to Timer</button>
+  </div>
+</div>
+</div>
+  </body>
+</body>
+</html>

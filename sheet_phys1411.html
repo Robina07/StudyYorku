@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Study Sheet-PHYS 1411</title>
+  <link rel="stylesheet" href="finalStyle.css">
+    <link rel="icon" href="https://yorkinternational.yorku.ca/files/2019/09/lion_logo-300x246.png" type="image/x-icon" />
+
+  <script src="script.js" defer="true"></script>
+ <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+<body>
+  <nav class="sidebar" id="sidebar">
+    <ul class="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sheet_general.html">Study Sheets</a></li>
+
+      <li class="submenu">
+        <button class="submenu-btn">MATH 1300 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_math1300.html">Formula Sheet</a></li>
+          <li><a href="quiz_math1300.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li class="submenu">
+        <button class="submenu-btn">MATH 1311 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_math1311.html">Formula Sheet</a></li>
+          <li><a href="quiz_math1311.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li class="submenu">
+        <button class="submenu-btn">MATH 1019 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_math1019.html">Formula Sheet</a></li>
+          <li><a href="quiz_math1019.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li class="submenu">
+        <button class="submenu-btn">PHYS 1411 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_phys1411.html">Formula Sheet</a></li>
+          <li><a href="quiz_phys1411.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li><a href="timer.html">Study Timer</a></li>
+      <li><a href="resources.html">Resources</a></li>
+    </ul>
+
+    <button class="collapse-btn" id="collapseBtn">≪</button>
+  </nav>
+  <div class ="content">
+  <h1>Formula Sheet - PHYS 1411</h1>
+  <hr>
+  <!-- Buttons on Top -->
+  <button class="check" id = "check">Knowledge Check! </button>
+  <div class="timersContainer">
+    <div class="timer-container">
+      <button class="toTimerPage" id = "toTimerPage">Study Timer</button>
+      <div id="time-display">00:00:00:00</div>
+
+      <div class="timer-buttons">
+        <button id="start-btn">Start</button>
+        <button id="pause-btn">Pause</button>
+        <button id="reset-btn">Reset</button>
+      </div>
+
+      <div id="set-time">
+        <input type="number" id="minutes-input" placeholder="Minutes">
+        <button id="set-btn">Set Timer</button>
+      </div>
+
+      <button id="toggle-mode" style="margin-top: 10px;">Switch to Timer</button>
+    </div>
+  </div>
+  <!-- Formula Sheet -->
+ <h2>CHAPTER 1:</h2>
+  <table>
+    <tr>
+      <th>Name</th>
+      <th>Method</th>
+      <th>Explanation</th>
+    </tr>
+    <tr>
+      <td>IDEA</td>
+      <td>I - Interpret
+        <br>D - Derive
+        <br>E - Evaluate
+        <br>A - Analyze
+      </td>
+      <td>Interpret what the question is asking and derive a strategy/formula to solve. Next, evaluate to find your solution, and analyze it to see if it makes sense!</td>
+    </tr>
+    <tr>
+      <td>Important SI Prefixes</td>
+      <td>giga - G - 10<sup>9</sup>
+        <br>mega - M - 10<sup>6</sup>
+        <br>kilo - k - 10<sup>3</sup>
+        <br>deca - da - 10<sup>1</sup>
+        <br>__ - __ - 10<sup>0</sup>
+        <br>centi - c - 10<sup>-2</sup>
+        <br>milli - m - 10<sup>-3</sup>
+        <br>micro - μ - 10<sup>-6</sup>
+      </td>
+      <td>These prefixes are helpful for expressing very large or small numbers in a convenient way</td>
+    </tr>
+  </table>
+ <h2>CHAPTERS 2, 3, 4:</h2>
+
+  <table>
+    <tr>
+      <th>Formula Name</th>
+      <th>Formula</th>
+      <th>Explanation</th>
+    </tr>
+    <tr>
+      <td>Position with constant acceleration</td>
+      <td>r&#x0304; = r&#x0304;<sub>o</sub> + v&#x0304;<sub>o</sub>t + <sup>1</sup>&frasl;<sub>2</sub>a&#x0304;t<sup>2</sup></td>
+      <td>This equation shows the relationship between final position (measured in meters), initial position (also measured in meters), velocity (measured in meters per second squared), time (measured in seconds), and unchanging acceleration (measured in meters per second squared)!</td>
+    </tr>
+    <tr>
+      <td>Velocity (after time, constant acceleration)</td>
+      <td>v&#x0304; = v&#x0304;<sub>o</sub> + a&#x0304;t</td>
+      <td>This equation shows the relationship between the final velocity (measured in meters per second), inital velocity (also measured in meters per second), unchanging acceleration (measured in meters per second squared), and time (measured in seconds)!</td>
+    </tr>
+    <tr>
+      <td>Velocity square (kinematic)</td>
+      <td>v&#x0304;<sub>x</sub><sup>2</sup> = v&#x0304;<sub>xo</sub><sup>2</sup> + 2a<sub>x</sub>(x - x<sub>o</sub>)</td>
+      <td>This equation shows the relationship between the square of final velocity (measured in meters per second) is equal to the square of the initial velocity plus 2 times the acceleration (measured in meters per second squared) and by the displacement of an object (measured in meters)!</td>
+    </tr>
+    <tr>
+      <td>Newton's Second Law</td>
+      <td>&#8721;<sub>i</sub>F&#x0304;<sub>i</sub> = ma&#x0304;</td>
+      <td>Newton's Second Law shows that a net force applied to an object is directly proportional to the object of mass m (measured in kg) multiplied by its acceleration (measured in meters per second squared)!</td>
+    </tr>
+    <tr>
+      <td>Friction force (kinetic)</td>
+      <td>f<sub>k</sub> = μ<sub>k</sub>N</td>
+      <td>Kinetical frictional force (measured in Newtons) is the force that opposes a moving object's motion, and is equal to the coefficient of kinetic friction multiplied by the normal force (also measured in Newtons)!</td>
+    </tr>
+    <tr>
+      <td>Friction force (static)</td>
+      <td>f<sub>s</sub> &#x2264; μ<sub>s</sub>N</td>
+      <td>Static frictional force (measured in Newtons) is the force that stops an object at rest from moving when a force is applied to it, and can be less than or equal to the coefficient of static friction multiplied by the normal force (also measured in Newtons)!</td>
+    </tr>
+    <tr>
+      <td>Hooke's Law (spring force)</td>
+      <td>F<sub>s</sub> = -kx</td>
+      <td>Hooke's Law (measured in Newtons) shows that spring force, F, is proportional to its displacement from equilibrium position (measured in meters). K is the spring constant (measured in Newtons per meter) and shows a spring's stiffness!</td>
+    </tr>
+    <tr>
+      <td>Gravity (acceleration)</td>
+      <td>g = 9.81m/s<sup>2</sup></td>
+      <td>Acceleration due to gravity (measured in meters per second squared) applies close to Earth's surface!</td>
+    </tr>
+    <tr>
+      <td>Centripetal acceleration</td>
+      <td>a<sub>r</sub> = <sup>v<sup>2</sup></sup>&frasl;<sub>r</sub></td>
+      <td>Centripetal acceleration (measured in meters per second squared) is the acceleration causing an object to move at constant velocity in a circular path!</td>
+    </tr>
+  </table>
+
+  <h2>CHAPTERS 5, 6, 7:</h2>
+  <table>
+    <tr>
+      <th>Formula Name</th>
+      <th>Formula</th>
+      <th>Explanation</th>
+    </tr>
+      <tr>
+        <td>Work</td>
+        <td>W = ∫F&#x0304; ‧ dr&#x0304;</td>
+        <td>Work (measured in Joules) is energy transferred when a force (measured in Newtons) makes an object move over a distance (measured in meters)!</td>
+      </tr>
+      <tr>
+        <td>Kinetic energy</td>
+        <td>K = <sup>1</sup>&frasl;<sub>2</sub>mv<sup>2</sup></td>
+        <td>Kinetic energy (measured in Joules) is equal to half of mass (kg) multiplied by velocity (m/s) squared, and is equal to net work!</td>
+      </tr>
+      <tr>
+        <td>Power</td>
+        <td>P = <sup>dW</sup>&frasl;<sub>dt</sub> = F&#x0304; ‧ v&#x0304;</td>
+        <td>Power (measured in watts) is the derivative of work with respect to time, but it is also equal to the dot product of the force and velocity!</td>
+      </tr>
+    </table>
+
+    <h2>OTHER HELPFUL FORMULAS / CONVERSIONS:</h2>
+    <table>
+      <tr>
+        <th>Formula Name</th>
+        <th>Formula</th>
+        <th>Explanation</th>
+      </tr>
+        <tr>
+          <td>Arc length</td>
+          <td>rθ=s</td>
+          <td>S is the arc length in meters, r is the radius of the circle in meters, and θ is the central angle subtended by the arc, in radians.</td>
+        </tr>
+        <tr>
+          <td>Meters per second to kilometers per hour</td>
+          <td>(<sup>m</sup>/<sub>s</sub>)(<sup>1km</sup>/<sub>1000m</sub>)(<sup>3600s</sup>/<sub>1h</sub>)</td>
+          <td>There are 1000m in 1km, and 3600s in 1h, so with this setup you will be able to convert!</td>
+        </tr>
+      <tr>
+        <td>Degrees to radians</td>
+        <td>1<sup>o</sup> x <sup>π</sup>/<sub>180<sup>o</sup></sub></td>
+        <td>There are <sup>π</sup>/<sub>180<sup>o</sup></sub> in 1<sup>o</sup>, so with this setup you will be able to converts!</td>
+      </tr>
+    </table>
+</div>
+</body>
+</html>
+

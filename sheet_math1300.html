@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Study Sheet-MATH 1300</title>
+  <link rel="stylesheet" href="finalStyle.css">
+  <link rel="icon" href="https://yorkinternational.yorku.ca/files/2019/09/lion_logo-300x246.png" type="image/x-icon" />
+
+  <script src="script.js" defer="true"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+
+<body>
+  <nav class="sidebar" id="sidebar">
+    <ul class="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sheet_general.html">Study Sheets</a></li>
+
+      <li class="submenu">
+        <button class="submenu-btn">MATH 1300 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_math1300.html">Formula Sheet</a></li>
+          <li><a href="quiz_math1300.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li class="submenu">
+        <button class="submenu-btn">MATH 1311 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_math1311.html">Formula Sheet</a></li>
+          <li><a href="quiz_math1311.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li class="submenu">
+        <button class="submenu-btn">MATH 1019 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_math1019.html">Formula Sheet</a></li>
+          <li><a href="quiz_math1019.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li class="submenu">
+        <button class="submenu-btn">PHYS 1411 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_phys1411.html">Formula Sheet</a></li>
+          <li><a href="quiz_phys1411.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li><a href="timer.html">Study Timer</a></li>
+      <li><a href="resources.html">Resources</a></li>
+    </ul>
+
+    <button class="collapse-btn" id="collapseBtn">≪</button>
+  </nav>
+  <div class="content">
+    <h1>Formula Sheet - MATH 1300</h1>
+    <hr>
+    <!-- Buttons on Top -->
+    <button class="check" id = "check">Knowledge Check! </button>
+    <div class="timersContainer">
+      <div class="timer-container">
+        <button class="toTimerPage" id = "toTimerPage">Study Timer</button>
+        <div id="time-display">00:00:00:00</div>
+
+        <div class="timer-buttons">
+          <button id="start-btn">Start</button>
+          <button id="pause-btn">Pause</button>
+          <button id="reset-btn">Reset</button>
+        </div>
+
+        <div id="set-time">
+          <input type="number" id="minutes-input" placeholder="Minutes">
+          <button id="set-btn">Set Timer</button>
+        </div>
+
+        <button id="toggle-mode" style="margin-top: 10px;">Switch to Timer</button>
+      </div>
+    </div>
+  <!-- Formula Sheet -->
+ <h2>Limit Laws:</h2>
+  <table>
+    <tr>
+      <th>Laws</th>
+      <th>Examples</th>
+      <th>Explanation</th>
+    </tr>
+
+    <tr>
+      <td>Sum/Difference</td>
+      <td>(lim x→a)[f(x) <sup>+</sup>/<sub>-</sub> g(x)] = 
+        <br>(lim x→a)[f(x)] <sup>+</sup>/<sub>-</sub> (lim x→a)[g(x)]</td>
+      <td>The sum/difference of two limits is equal to the limit of one plus or minus the limit of the other!</td>
+    </tr>
+
+    <tr>
+      <td>Constant</td>
+      <td>(lim x→a)[k * f(x)] = k * (lim x→a)[f(x)]</td>
+      <td>When doing a limit question with a constant, you can bring it outside the limit and multiply the limit with it!</td>
+    </tr>
+
+    <tr>
+      <td>Product</td>
+      <td>(lim x→a)[f(x) * g(x)] = 
+        <br>(lim x→a)[f(x)] * (lim x→a)[g(x)]</td>
+      <td>When multiplying with two functions in a limit, you can multiply the individual limits!</td>
+    </tr>
+
+    <tr>
+      <td>Quotient</td>
+      <td>(lim x→a)[f(x) / g(x)] = 
+        <br>(lim x→a)[f(x)] / (lim x→a)[g(x)]</td>
+      <td>When dividing with two functions in a limit, you can divide the individual limits (provided the limit in the denominator doesn't equal 0)!</td>
+    </tr>
+
+    <tr>
+      <td>Power/Root</td>
+      <td>(lim x→a)[f(x)<sup>n</sup>] = 
+        <br>((lim x→a)[f(x)])<sup>n</sup></td>
+      <td>When a function is to the power of positive integer n, you can bring that power to the whole limit!</td>
+    </tr>
+  </table>
+
+ <h2>Precise Definition of a Limit:</h2>
+  <table>
+    <tr>
+      <th>Name</th>
+      <th>Equation</th>
+      <th>Explanation</th>
+    </tr>
+    <tr>
+      <td>Epsilon-delta proof</td>
+      <td>0 < |x − a| < 𝛿 => |f(x) − L| < 𝜀</td>
+      <td>For every 𝜀 (epsilon) > 0, there exists 𝛿 (delta) > 0 such that if x is within 𝛿 of a (but not equal), then f(x) is within 𝜀 of L. L is the limit value outputs of f(x) that we are getting close to.</td>
+    </tr>
+  </table>
+  
+  <h2>Derivatives:</h2>
+  <table>
+    <tr>
+      <th>Rules</th>
+      <th>Equation</th>
+      <th>Explanation</th>
+    </tr>
+    <tr>
+      <td>Constant Rule</td>
+      <td>f(x) = c, f'(x) = 0</td>
+      <td>When taking the derivative of a constant, it is equal to 0!</td>
+    </tr>
+    <tr>
+      <td>Constant Multiple Rule</td>
+      <td>c * f(x), c * f'(x)</td>
+      <td>When taking the derivative of a constant multiplied by a function, it is equal to the constant multiplied by the derivative of the function!</td>
+    </tr>
+    <tr>
+      <td>Sum/Difference Rule</td>
+      <td>d/dx[f(x) <sup>+</sup> / <sub>-</sub> g(x)]
+      <br> = f'(x) <sup>+</sup> / <sub>-</sub> g'(x) </td>
+      <td>When taking the derivative the sum or difference of two functions, it is equal to the sum or difference of the derivatives of the two functions!</td>
+    </tr>
+    <tr>
+      <td>Product Rule</td>
+      <td>d/dx[f(x) * g(x)]
+        <br> = f(x) * g'(x) + g(x) * f'(x)</td>
+      </td>
+      <td>When taking the derivative of the product of two functions, it is equal to the first function multiplied by the derivative of the second function plus the second function multiplied by the derivative of the first function!</td>
+    </tr>
+    <tr>
+      <td>Quotient Rule</td>
+      <td>d/dx[f(x) / g(x)]
+        <br> = [g(x) * f'(x) - f(x) * g'(x)] / [g(x)]<sup>2</sup></td>
+      <td>When taking the derivative of the quotient of two functions, it is equal to the denominator function multiplied by the derivative of the numerator function minus the numerator function multiplied by the derivative of the denominator function, all over the denominator function squared!</td>
+    </tr>
+    <tr>
+      <td>Chain Rule</td>
+      <td>d/dx[f(g(x))] = f'(g(x)) * g'(x)</td>
+      <td>When taking the derivative of a composite function, it is equal to the derivative of the outer function evaluated at the inner function multiplied by the derivative of the inner function!</td>
+    </tr>
+  </table>
+
+  <h2>Trig Concepts:</h2>
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Equation</th>
+    <th>Explanation</th>
+  </tr>
+  <tr>
+    <td>Trig Derivatives</td>
+    <td>d/dx[sin(x)] = cos(x)
+      <br>d/dx[cos(x)] = -sin(x)
+      <br>d/dx[tan(x)] = sec<sup>2</sup>(x)
+      <br>d/dx[csc(x)] = -csc(x)cot(x)
+      <br>d/dx[sec(x)] = sec(x)tan(x)
+      <br>d/dx[cot(x)] = -csc<sup>2</sup>(x)
+    </td>
+    <td>Derivatives of trigonometric functions!</td>
+  </tr>
+  <tr>
+    <td>Inverse Trig Derivatives</td>
+    <td>
+      d/dx[arcsin(x)] = 1 / √(1 - x<sup>2</sup>)<br>
+      d/dx[arccos(x)] = -1 / √(1 - x<sup>2</sup>)<br>
+      d/dx[arctan(x)] = 1 / (1 + x<sup>2</sup>)<br>
+      d/dx[arccot(x)] = -1 / (1 + x<sup>2</sup>)<br>
+      d/dx[arcsec(x)] = 1 / (|x|√(x<sup>2</sup> - 1))<br>
+      d/dx[arccsc(x)] = -1 / (|x|√(x<sup>2</sup> - 1))
+    </td>
+    <td>Derivatives of inverse trigonometric functions!</td>
+  </tr>
+</table>
+
+
+  <h2>Other Helpful Concepts:</h2>
+  <table>
+    <tr>
+      <th>Name</th>
+      <th>Equation</th>
+      <th>Explanation</th>
+    </tr>
+    <tr>
+      <td>Euler's Number</td>
+      <td>d/dx(e<sup>x</sup>) = e<sup>x</sup></td>
+      <td>When taking the derivative of Euler's Number, it is equal to itself!</td>
+    </tr>
+    <tr>
+      <td>Euler's Number with a Function</td>
+      <td>d/dx(e<sup>f(x)</sup>) = e<sup>f(x)</sup> * f'(x)</td>
+      <td>When taking the derivative of Euler's Number with a function, it is equal to itself multiplied by the derivative of the function!</td>
+    </tr>
+    <tr>
+      <td>Natural Logarithm</td>
+      <td>d/dx(ln(x)) = 1/x</td>
+      <td>When taking the derivative of the natural logarithm of x, it is equal to 1 divided by x!</td>
+    </tr>
+    <tr>
+      <td>Natural Logarithm with a Function</td>
+      <td>d/dx(ln(f(x))) = f'(x) / f(x)</td>
+      <td>When taking the derivative of the natural logarithm of a function, it is equal to the derivative of the function divided by the function itself!</td>
+    </tr>
+    <tr>
+      <td>Implicit Differentiation</td>
+      <td>If y is a function of x, then d/dx[y] = dy/dx</td>
+      <td>When differentiating a variable y that is implicitly defined as a function of x, we treat y as a function of x and apply the chain rule, resulting in dy/dx!</td>
+    </tr>
+  </table>
+</div>
+</body>
+
+</html>

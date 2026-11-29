@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Study Sheet-MATH 1311</title>
+  <link rel="stylesheet" href="finalStyle.css">
+  <link rel="icon" href="https://yorkinternational.yorku.ca/files/2019/09/lion_logo-300x246.png" type="image/x-icon" />
+  <script src="script.js" defer="true"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+
+<body>
+  <nav class="sidebar" id="sidebar">
+    <ul class="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sheet_general.html">Study Sheets</a></li>
+
+      <li class="submenu">
+        <button class="submenu-btn">MATH 1300 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_math1300.html">Formula Sheet</a></li>
+          <li><a href="quiz_math1300.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li class="submenu">
+        <button class="submenu-btn">MATH 1311 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_math1311.html">Formula Sheet</a></li>
+          <li><a href="quiz_math1311.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li class="submenu">
+        <button class="submenu-btn">MATH 1019 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_math1019.html">Formula Sheet</a></li>
+          <li><a href="quiz_math1019.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li class="submenu">
+        <button class="submenu-btn">PHYS 1411 ▸</button>
+        <ul class="submenu-list">
+          <li><a href="sheet_phys1411.html">Formula Sheet</a></li>
+          <li><a href="quiz_phys1411.html">Quiz</a></li>
+        </ul>
+      </li>
+
+      <li><a href="timer.html">Study Timer</a></li>
+      <li><a href="resources.html">Resources</a></li>
+    </ul>
+    <button class="collapse-btn" id="collapseBtn">≪</button>
+  </nav>
+  <div class="content">
+    <h1>Formula Sheet - MATH 1311</h1>
+    <hr>
+    <!-- Buttons on Top -->
+
+    <button class="check" id = "check">Knowledge Check! </button>
+    <div class="timersContainer">
+      <div class="timer-container">
+        <button class="toTimerPage" id = "toTimerPage">Study Timer</button>
+        <div id="time-display">00:00:00:00</div>
+
+        <div class="timer-buttons">
+          <button id="start-btn">Start</button>
+          <button id="pause-btn">Pause</button>
+          <button id="reset-btn">Reset</button>
+        </div>
+
+        <div id="set-time">
+          <input type="number" id="minutes-input" placeholder="Minutes">
+          <button id="set-btn">Set Timer</button>
+        </div>
+
+        <button id="toggle-mode" style="margin-top: 10px;">Switch to Timer</button>
+      </div>
+    </div>
+    <!-- Formula Sheet -->
+
+    <h2>1.1 DESCRIPTIVE STATISTICS</h2>
+
+    <table>
+      <tr>
+        <th>Definitions</th>
+        <th>Description</th>
+        <th>Examples</th>
+      </tr>
+      <tr>
+        <td>Raw data</td>
+        <td>Numbers and category labels that have been collected but not processed/organized</td>
+        <td>Data we collect - 10,15,66,77,90,74,4,53,12,85,14,75 </td>
+      </tr>
+      <tr>
+        <td>Variable</td>
+        <td>characteristic that can differ from one individual to the next</td>
+        <td>Age, Height</td>
+      </tr>
+      <tr>
+        <td>Observational unit</td>
+        <td>a single individual entity in a study</td>
+        <td>One of the student from all the university students sampled</td>
+      </tr>
+      <tr>
+        <td>Dataset </td>
+        <td>complete set of raw data, for all observational units and variables, in a survey/experiment</td>
+        <td>All the data set from the sampled unit</td>
+      </tr>
+
+      <tr>
+        <td>Population</td>
+        <td>entire group of individuals or objects we are interested in studying</td>
+        <td>All the univeristy student the study is based on </td>
+      </tr>
+      <tr>
+        <td>Sample</td>
+        <td>subset of the population that we actually collect data from,
+          used to make inferences about the population.</td>
+        <td>250 students were sampled and were on campus when the sampling took place</td>
+      </tr>
+      <tr>
+        <td>Sample Size</td>
+        <td>total number of observational units</td>
+        <td>The number of students Sampled - 250 Students</td>
+      </tr>
+      <tr>
+        <td>Statistic</td>
+        <td>a summary measure computed from sample data</td>
+        <td>The mean number of the data in the sample</td>
+      </tr>
+      <tr>
+        <td>Parameter</td>
+        <td>a summary measure using data for an entire population</td>
+        <td>The mean number of data for all the population that is representative </td>
+      </tr>
+    </table>
+
+    <h2>1.2 Types of Variables</h2>
+    <table>
+      <tr>
+        <th>Concept</th>
+        <th>Description</th>
+        <th>Examples</th>
+      </tr>
+      <tr>
+        <td> Categorical Variable </td>
+        <td>raw data consists of group/category names that don’t necessarily have any logical ordering</td>
+        <td>Gender, Blood Type, Hair color</td>
+      </tr>
+
+      <tr>
+        <td>ordinal variable</td>
+        <td>categorical variable that has ordered categories</td>
+        <td> ranking something accoding to liking in a given scale </td>
+      </tr>
+
+      <tr>
+        <td>Numerical/Quantitative Variable</td>
+        <td>raw data are either numerical measurements, or counts collected from each individual</td>
+        <td>Age, hours, height</td>
+      </tr>
+    </table>
+
+    <h2>2.1 Five Number Summary </h2>
+    <table>
+      <tr>
+        <th>Concepts</th>
+        <th>Description</th>
+        <th>Examples</th>
+      </tr>
+      <tr>
+        <td>Minimum value</td>
+        <td>The lowest value in the given data set</td>
+        <td>In the data set: 5,8,16,32,50,64,180. The minimum value would be 5</td>
+      </tr>
+      <tr>
+        <td>Lower quartile</td>
+        <td>It is the median of the lower half of data</td>
+        <td>In the data set: 5,8,16,32,50,64,180. The lower quartile would be 8</td>
+      </tr>
+      <tr>
+        <td>Median</td>
+        <td>The middle value of the data set</td>
+        <td>In the data set: 5,8,16,32,50,64,180. The median would be 32</td>
+      </tr>
+      <tr>
+        <td>Upper quartile</td>
+        <td>It is the median of the upper half of data</td>
+        <td>In the data set: 5,8,16,32,50,64,180. The upper quartile would be 64</td>
+      </tr>
+      <tr>
+        <td>Maximum value</td>
+        <td>The highest value in the given data set</td>
+        <td>In the data set: 5,8,16,32,50,64,180. The maximum value would be 180</td>
+      </tr>
+    </table>
+
+    <h2>2.2 Other Summary measures</h2>
+
+    <table>
+      <tr>
+        <th>Methods</th>
+        <th>Description</th>
+        <th>Important Details</th>
+      </tr>
+      <tr>
+        <td>Boxplot</td>
+        <td>A simple way to picture the information in one or more five
+          number summaries.</td>
+        <td>Only useful when comparing two or more groups,
+          and is an effective tool for identifying outliers. </td>
+      </tr>
+      <tr>
+        <td>Histograms</td>
+        <td>Used as a tool for judging the shape of a
+          dataset with moderate or large sample sizes.</td>
+        <td>If there are too few intervals or too many, we may not see the
+          true shape of the data</td>
+      </tr>
+
+      <tr>
+        <td>Percentiles</td>
+        <td>The kth percentile is a number that has k% of the data values at or below it. </td>
+        <td>
+          <p>Lower quartile = 25th percentile</p>
+          <p>Median = 50th percentile</p>
+          <p>Upper quartile = 75th percentile</p>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Outliers</td>
+        <td>They are information points that deviate
+          significantly from the observations in a dataset.</td>
+        <td>In the data set: 5,8,16,32,50,64,180. The outlier would be 180</td>
+      </tr>
+    </table>
+
+    <h2>3.1 Event Relations and Their Probabilities</h2>
+    <table>
+      <tr>
+        <th>Theories</th>
+        <th>Notation</th>
+        <th>Examples or Equations</th>
+      </tr>
+
+      <tr>
+        <td>The complement</td>
+        <td>The complement of an event A is denoted by A<sup>c</sup></td>
+        <td>P(𝑨)+P(𝑨<sup>c</sup>)=1</td>
+      </tr>
+
+      <tr>
+        <td>The union</td>
+        <td>The union of two events, A and B, is denoted by AUB</td>
+        <td>P(𝑨U𝑩)=P(𝑨)+P(𝑩) - P(𝑨&#8745𝑩) </td>
+      </tr>
+
+      <tr>
+        <td>The intersection</td>
+        <td>The intersection of two events, A and B, is denoted by A&#8745B</td>
+        <td>This shows all the events that are in both A and B</td>
+      </tr>
+
+      <tr>
+        <td>Mutually exclusive, </td>
+        <td>This means the two events cannot simultaneously occur</td>
+        <td>
+          <p>P(𝑨U𝑩)=P(𝑨)+P(𝑩)</p>
+          <p>P(𝑨&#8745𝑩)=0</p>
+        </td>
+      </tr>
+      <tr>
+        <td>De Morgan's Laws</td>
+        <td>This law is used for the compliments of Union and intersection</td>
+        <td>(𝑨 ∩ 𝑩)<sup>c</sup> = 𝑨<sup>c</sup> ∪ 𝑩</td>
+      </tr>
+    </table>
+
+    <h2>3.2 Probabilities</h2>
+    <table>
+
+      <tr>
+        <th>Concepts</th>
+        <th>Description</th>
+        <th>Examples</th>
+      </tr>
+
+      <tr>
+        <td>Permutations</td>
+        <td>A permutation of a set of objects is an ordered
+          arrangement of the objects without repetition</td>
+        <td>P(𝑛,𝑘) = <sup>n!</sup>&frasl;<sub>(𝑛-𝑘)!</sub></td>
+      </tr>
+
+      <tr>
+        <td>Combination</td>
+        <td>A combination is a set of objects in an
+          unordered subset of the objects without repetition. </td>
+        <td>C(𝑛,𝑘) = <sup>𝑛!</sup>&frasl;<sub>𝑘!(𝑛-𝑘)!</sub></td>
+      </tr>
+
+      <tr>
+        <td>Conditional Probabilities</td>
+        <td>Conditional probability is what happens when we
+          restrict the sample space and ask a probability question. </td>
+        <td>P(𝐴|𝐵) = <sup>P(𝐴&#8745𝐵)</sup>&frasl;<sub>P(𝐵)</sub></td>
+      </tr>
+      <tr>
+        <td>Independence</td>
+        <td>The outcome of one event has no influence on the outcome of another event</td>
+        <td>𝑃 𝐴 𝐵 = 𝑃(𝐴) or 𝑃 𝐵 𝐴 = 𝑃 𝐵 .</td>
+      </tr>
+
+      <tr>
+        <td>Bayes's Rule</td>
+        <td>This allows us to reverse our conditional probability questions.
+          If you know the Probability of A given B, now we can find the probability of B given A. </td>
+        <td>P(𝑩|𝑨) = <sup>P(𝑨|𝑩) P(𝑩)</sup>&frasl;<sub>P(𝑨)</sub></td>
+      </tr>
+    </table>
+    <h2>4.1 Discrete Random Variables</h2>
+    <table>
+      <tr>
+        <th>Concepts</th>
+        <th>Description</th>
+        <th>Examples</th>
+      </tr>
+
+      <tr>
+        <td>Mean</td>
+        <td>This is also called the expected value and can be represented in 2 ways</td>
+        <td>E(𝑋)= 𝜇 = &Sigma;𝑥𝑝(𝑥)</td>
+      </tr>
+
+      <tr>
+        <td>Variance</td>
+        <td>Variance is a statistical measure of how spread out a data set is from its mean</td>
+        <td> 𝜎<sup>2</sup> = &Sigma;(𝑥 − 𝜇)<sup>2</sup>𝑝(𝑥)</td>
+      </tr>
+
+      <tr>
+        <td>Standard Deviation</td>
+        <td>This describes how spread out a set of data is from its average</td>
+        <td>𝜎 = &radic;𝜎<sup>2</sup></td>
+      </tr>
+
+      <tr>
+        <td>Binomial Distribution</td>
+        <td>The Binomial distribution describes the probability of getting exactly 𝑘 successes in 𝑛 independent trials
+          if
+          each trial has a probability of success p</td>
+        <td>P(𝑋=𝑘) = (<sup>𝑛</sup><sub>𝑘</sub>) 𝑝<sup>𝑘</sup> (1-𝑝)<sup>𝑛-𝑘</sup></td>
+      </tr>
+
+      <tr>
+        <td>Poisson Distribution</td>
+        <td>The Poisson random variable X is a model for data that represent the number of occurrences of a
+          specified event in a given unit of time or space. </td>
+        <td>𝑃(𝑋=𝑘) = 𝑒<sup>−𝜆</sup>(𝜆)<sup>𝑘</sup>&frasl;<sub>𝑘!</sub></td>
+      </tr>
+    </table>
+
+    <h2>4.2 Continuous Random Variables</h2>
+    <table>
+      <tr>
+        <th>Concepts</th>
+        <th>Description</th>
+        <th>Examples</th>
+      </tr>
+
+      <tr>
+        <td>Uniform Distribution</td>
+        <td>The values of a uniform random variable are evenly distributed over a given interval.</td>
+        <td>𝑃 (𝑋 &lt; 𝑥) = <sup>(𝑥 − 𝑎)</sup>&frasl;<sub>𝑏-𝑎</sub></td>
+      </tr>
+
+      <tr>
+        <td>Normal Distribution</td>
+        <td>The normal</td>
+        <td>P(<sup>	&#119833-&#119872</sup>&frasl;<sub> &#963;</sub> &le; <sup>&#119833-&#119872</sup>&frasl;<sub>&#963;</sub> &le;
+          <sup>&#119833-&#119872</sup>&frasl;<sub>&#963;</sub>)</td>
+      </tr>
+
+      <tr>
+        <td>Standardizing Values</td>
+        <td>To approximate probabilities, we standardize the values of X</td>
+        <td>Z = <sup>X-𝑛𝑝</sup>&frasl;<sub>&radic;𝑛𝑝q</sub></td>
+      </tr>
+    </table>
+
+  <h2>5.1 Sampling Distributions</h2>  
+    <table>
+      <tr>
+        <th>Concepts</th>
+        <th>Description</th>
+        <th>Examples</th>
+      </tr>
+      <tr>
+        <td>Population Proportion and Population Mean</td>
+        <td>This is represented by 𝑝 and &mu; </td>
+        <td><p>𝑝 = proportion of the population falling into that category</p>
+        <p>𝜇 = population mean for the variables</p></td>
+      </tr>
+
+      <tr>
+        <td>Sample Proportion and Sample Mean</td>
+        <td>This is represented by 𝑝&#x0302; and  </td>
+        <td><p>𝜇 = population mean for the variable</p>
+        <p> 𝑥&#772;= sample mean for the variable</p></td>
+      </tr>
+      <tr>
+        <td>Central Limit Theorem</td>
+        <td>If a random sample of 𝑛 observations are drawn from a non-normal population with finite &mu; and &#963;, 
+          then when 𝑛 is large, the sampling distribution of the sample mean, 𝑋&#772;, is approximately 
+          normally distributed, with mean &mu; and standard deviation <sup>&#963;</sup>&frasl;<sub>&radic;𝑛</sub></td>
+        <td> When 𝑛 is large, these statistics will have approximately normal distributions. 
+          This will allow us to describe their behaviours 
+          and evaluate the reliability of our inferences</td>
+      </tr>  
+    </table>
+  <h2>5.2 Important Equations</h2>
+    <table>
+      <tr>
+        <th>Formula Name</th>
+        <th>Formula </th>
+        <th>Description</th>
+      </tr>
+
+      <tr>
+        <td>Mean for sample proportion</td>
+        <td>E(𝑝&#x0302;)=𝑝</td>
+        <td>This is the expected value of the sample</td>
+      </tr>
+
+        <tr>
+        <td>Standard deviation for sample proportion</td>
+        <td>𝑠𝑑(𝑝&#x0302;) = &radic;<sup>𝑝(1-𝑝)</sup>&frasl;<sub>𝑛</sub></td>
+        <td>This can estimate how far apart the sample proportion and
+           the true population proportion are likely to be. </td>
+      </tr>
+
+        <tr>
+        <td>Standard error for sample proportion</td>
+        <td>se( 𝑝&#x0302;) = &radic;<sup>𝑝&#x0302;(1-𝑝&#x0302;)</sup>&frasl;<sub>𝑛</sub></td>
+        <td>In the situations where we don't have the value of 𝑝 we use 𝑝&#x0302; to get 
+          an estimate of the standard deviation of 𝑝&#x0302;
+        </td>
+      </tr>
+
+        <tr>
+        <td>Mean for sample mean</td>
+        <td>E(𝑋&#772;) = &mu;</td>
+        <td>This is the expected value of the sample</td>
+      </tr>
+
+      <tr>
+        <td>Standard deviation for sample mean</td>
+        <td><sup>&#963;</sup>&frasl;<sub>&radic;n</sub></td>
+        <td>This can estimate how far apart the sample mean and
+           the true population mean are likely to be.</td>
+      </tr>
+      <tr>
+        <td>Standard error for sample mean</td>
+        <td><sup>s</sup>&frasl;<sub>&radic;n</sub></td>
+        <td>In the situations where we don't have the value of &#963; we use s to get 
+          an estimate of the standard deviation of &#963;</td>
+      </tr>
+    </table>
+
+  </div>
+</body>
+
+</html>
