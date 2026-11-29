@@ -1,0 +1,621 @@
+/** url for importing new text fonts for website-- mainly Abril Fatface and Merriweather **/
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Merriweather:wght@300;400;700&display=swap');
+/** main body styling and header styling for h1,h2,h3 and header's on table **/
+body {
+  margin: 0;
+  background-color: #EFF1ED;
+  font-family: 'Merriweather', serif;
+  color: #013a20;
+  display: flex;
+}
+
+h1,h2,h3,th {
+  font-family: 'Abril Fatface', serif;
+  color: #013a20;
+}
+
+/* Heading for the formula sheets */
+h1 {
+  text-align: center;
+  font-size: 50px;
+}
+
+/** side bar styling **/
+.sidebar {
+  width: 230px;
+  background-color: #013a20;
+  height: 100vh;
+  padding-top: 10px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  overflow-y: auto;
+  transition: width 0.3s ease;
+  box-shadow: 3px 0 8px rgba(0, 0, 0, 0.12);
+  z-index: 1000;
+}
+/* reduced menu size */
+.sidebar.collapsed {
+  width: 60px;
+}
+
+/** main menu styling and hover **/
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 10px 20px;
+  color: #EFF1ED;
+  text-decoration: none;
+  font-weight: 700;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.menu a:hover {
+  background-color: #478c5c;
+  color: #EFF1ED;
+}
+
+/** submenu and button styling **/
+.submenu {
+  margin-top: 5px;
+}
+
+.submenu-btn {
+  width: 100%;
+  text-align: left;
+  background-color: #cdd193;
+  border: none;
+  color: #013a20;
+  font-weight: 700;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.submenu-btn:hover {
+  background-color: #478c5c;
+  color: #EFF1ED;
+}
+
+.submenu-list {
+  display: none;
+  background-color: #013a20;
+}
+
+.submenu-list a {
+  padding: 8px 35px;
+  background-color: #478c5c;
+  color: #EFF1ED;
+  font-weight: normal;
+}
+
+.submenu-list a:hover {
+  background-color: #2f5f3f;
+}
+
+/** button collapse **/
+.collapse-btn {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background-color: #cdd193;
+  color: #013a20;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  border-radius: 10px;
+  padding: 8px 12px;
+  transition: background-color 0.2s, transform 0.2s;
+  z-index: 1100;
+}
+
+.collapse-btn:hover {
+  background-color: #478c5c;
+  color: #EFF1ED;
+  transform: scale(1.05);
+}
+
+.sidebar.collapsed .menu,
+.sidebar.collapsed .submenu-btn {
+  display: none;
+}
+
+/* Styling for the formula sheet table */
+/** styling for table headings and table info */
+th,td {
+  border-collapse: collapse;
+  border: 5px solid #013a20;
+  text-align: center;
+  width: 100%;
+}
+
+td {
+  padding: 30px;
+  font-size: 30px;
+  color: #EFF1ED;
+  background-color: #478c5c;
+}
+
+th {
+  padding: 80px;
+  font-size: 43px;
+  color: #EFF1ED;
+  background-color: #013a20;
+}
+
+table {
+  padding-right: 10px;
+  padding-top: 10px;
+}
+
+/* Hover effect for table rows */
+tr:hover td {
+  background-color: #2f5f3f;
+  color: #F7EFD3;
+  font-weight: bolder;
+  font-size: 38px;
+}
+
+
+/* To align all content so that the menu bar doesn't cover it */
+.content {
+  padding-left: 250px;
+}
+
+/* --- CHECK & TIMER BUTTONS --- */
+.check {
+  background-color: #478c5c;
+  border-radius: 12px;
+  color: #EFF1ED;
+  padding: 25px 35px;
+  text-align: center;
+  display: inline-block;
+  font-size: 20px;
+  cursor: pointer;
+  margin-bottom: 150px;
+  text-decoration: none;
+  border: none;
+  box-shadow: 0 9px #2f5f3f;
+}
+
+.timersContainer {
+  display: flex;
+  float: right;
+  align-items: center;
+  margin-right: 75px;
+}
+/** button on timer---redirects user to timer mainpage **/
+.toTimerPage {
+  display: block;
+  margin-right: 100px;
+  background-color: #478c5c;
+  border-radius: 12px;
+  color: #EFF1ED;
+  padding: 15px 15px;
+  text-align: center;
+  font-size: 20px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  text-decoration: none;
+  border: none;
+  box-shadow: 0 9px #02571a;
+  width: 100%;
+}
+
+.toTimerPage:active{
+  box-shadow: 0 5px #02571a(1,58,32,0.25);
+  transform: translateY(4px);
+}
+
+.check:active {
+  box-shadow: 0 5px #2f5f3f(1,58,32,0.25);
+  transform: translateY(4px);
+}
+
+button:hover {
+  background-color: #bacc81;
+  color: #013a20;
+  transition: 0.5s;
+  text-decoration: underline;
+}
+
+a:hover {
+  background-color: #bacc81;
+  color: #013a20;
+  transition: 0.5s;
+  text-decoration: underline;
+}
+
+/* study timer styling */
+.timer-container, .time {
+  width: 220px;
+  padding: 15px;
+  text-align: center;
+  background-color: #013a20;
+  border: 2px solid #bacc81;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px #478c5c(1,58,32,0.12);
+  font-family: 'Merriweather', serif;
+}
+
+.time{
+  margin-left: 180px;   
+  margin-right: 200px;  
+  margin-top: 10px;
+  zoom:200%;
+
+}
+#time-display {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #bacc81;
+  font-family: 'Abril Fatface', serif;
+}
+
+.timer-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.timer-buttons button,
+#set-btn {
+  padding: 6px 12px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: none;
+  background-color: #C9B458;
+  color: #013a20;
+  cursor: pointer;
+  font-weight: 700;
+  transition: transform 0.12s ease, opacity 0.12s ease;
+}
+
+#set-btn {
+  background-color: #C9B458;
+  color: #013a20;
+  border: 1px solid #bacc81;
+}
+
+.timer-buttons button:hover,
+#set-btn:hover {
+  opacity: 0.95;
+}
+
+.timer-buttons button:active,
+#set-btn:active {
+  transform: scale(0.96);
+}
+
+#set-time {
+  margin-top: 10px;
+}
+
+#minutes-input {
+  width: 70px;
+  padding: 6px;
+  margin-right: 6px;
+  border: 2px solid #bacc81;
+  border-radius: 8px;
+  font-size: 14px;
+  text-align: center;
+}
+  .timer-buttons button,
+  #set-btn {
+    flex: 1;
+    min-width: 70px;
+  }
+
+  .timer-container {
+    padding: 12px;
+  }
+
+
+
+/* The progress bar */
+.bar {
+  background-color: #cdd193;
+  width: 50%;
+  border-radius: 15px;
+  margin-left: 25%;
+}
+
+/* The progress */
+.progress {
+  background-color: #478c5c;
+  padding: 1%;
+  border-radius: 15px;
+  width: 0%;
+}
+
+.check:hover, .toTimerPage:hover {
+  text-decoration: none;
+}
+
+/* Image scaling */
+#transformImage {
+  transition: 0.3s ease;
+  transform: scale(100%);
+}
+
+#transformImage:hover {
+  transition: 0.3s ease;
+  cursor: pointer;
+  transform: scale(150%);
+}
+
+.choice {
+  display: block;
+  position: relative;
+  padding-left: 35px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  font-size: 22px;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+/* Styling the selector button in quiz page */
+
+.choice input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.multiple {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 25px;
+  width: 25px;
+  background-color: #ccc;
+  border-radius: 50%;
+}
+
+.choice input:checked ~ .multiple {
+  background-color: #02571a;
+}
+
+
+.multiple:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+
+.choice input:checked ~ .multiple:after {
+  display: block;
+}
+
+.choice .multiple:after {
+  top: 9px;
+  left: 9px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: white;
+}
+
+.questions {
+  width: 500px;
+  min-width: 800px;
+  margin: 80px 350px 100px;
+  background: #478c5c;
+  padding: 20px;
+  border-radius: 5px;
+  border: 8px dashed #cdd193;
+  color: #EFF1ED;
+}
+
+.questions p {
+  font-size: 30px;
+  font-family: 'Abril Fatface', serif;
+}
+
+.status {
+  width: 300px;
+  max-width: 800px;
+  margin: 60px 0 0;
+  background: #bacc81;
+  padding: 20px 25px;
+  color: #2B2B2B;
+  border: 6px solid #cdd193;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+}
+
+.status p {
+  font-size: 18px;
+  margin: 8px 0;
+  font-weight: 700;
+}
+
+.status span {
+  font-weight: 700;
+  color: #013a20;
+}
+
+/** Resources Page Styling **/
+.course-table {
+  width: 100%;
+  max-width: 1000px;
+  table-layout: fixed;
+  margin: 30px 0 30px 0;
+  background-color: #EFF1ED;
+  border: 5px solid #bacc81;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.course-table th,
+.course-table td {
+  padding: 20px;
+  font-size: 26px;
+  text-align: left;
+  border: 5px solid #013a20;
+  word-wrap: break-word;
+}
+
+.course-table th {
+  background-color: #013a20;
+  color: #EFF1ED;
+  font-weight: 700;
+  font-family: 'Abril Fatface', serif;
+  font-size: 40px;
+}
+
+.course-table td {
+  background-color: #478c5c;
+  color: #EFF1ED;
+}
+
+.course-table td ul {
+  text-align: left;
+  list-style-position: inside;
+  margin: 0;
+  padding-left: 15px;
+}
+
+.course-table td ul li {
+  margin-bottom: 6px;
+  font-size: 20px;
+}
+
+.course-table td a {
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.course-table td a:hover {
+  color: #013a20;
+  background-color: #bacc81;
+  text-decoration: underline;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+.course-table tr:nth-child(even) td {
+  background-color: #2f5f3f;
+}
+
+.course-table tr:hover td {
+  background-color: #2f5f3f;
+  color: #EFF1ED;
+}
+
+/* Styling for Course Select in Study Sheets */
+.courseSelect {
+  background-color: #2f5f3f;
+  color: #EFF1ED;
+  padding: 30px 50px;
+  font-size: 35px;
+  border: none;
+  cursor: pointer;
+}
+
+.courseSelect:hover, .courseSelect:focus {
+  background-color: #478c5c;
+  color: #ffff;
+  text-decoration: none;
+
+}
+
+.content {
+    position: relative;
+    display: inline-block;
+  }
+
+.allcourses {
+  display: none;
+  position: relative;
+  background-color: #2f5f3f;
+  min-width: 229px;
+  overflow: auto;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.08);
+  z-index: 1;
+}
+.allcourses a {
+  color: #013a20;
+  padding: 22px 30px;
+  text-decoration: none;
+  display: block;
+  font-size: 22px;
+  color: white
+}
+
+.content a:hover {
+  background-color: #478c5c;
+  color: #C9B458;
+  font-size: 35px;
+}
+
+.show {display: block;}
+
+.general{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 45vh ;
+  width: 150vh;
+  background-color: #7A7F67;
+}
+
+.codes {
+  font-size: 30px;
+  text-align: center;
+}
+
+/* Styling for HomePage */
+.intro{
+  text-align: center;
+  font-size: 22px;
+  padding-right: 20px;
+}
+video{
+  max-width: 1500px;
+  height: 500px;
+}
+
+hr {
+  border: none;
+  border-top: 20px double #bacc81;
+  margin: 30px 85px;
+  width: 1200;
+}
+
+h2 {
+  color: #013a20;
+  font-size: 35px;
+  margin-top: 50px;
+}
+
+/* Feedback */
+.feedback {
+  width: 100%;
+  min-height: 50px;
+  font-size: 16px;
+  border: 2px solid #cdd193;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  color: #013a20;
+}
+
+p{
+ text-align: center;
+  font-size: 22px;
+  padding-right: 20px;
+}
